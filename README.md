@@ -1,4 +1,9 @@
-# 空地协同数字孪生平台
+# 基于MATLAB和陆空机器人的多机编队控制算法与数字孪生平台
+本仓库为空中单元的控制软件包
+
+其他组件代码仓库 ↓
+- [空中机器人仓库](https://github.com/SIANQSQ/MATLAB_UAV)
+- [地面机器人仓库](https://github.com/SIANQSQ/MATLAB_UGV)
 
 本项目是一个基于 MATLAB 的空地协同可视化应用，支持无人机（UAV）与无人车（UGV）的三维轨迹展示、虚拟跟随和实验回放。
 
